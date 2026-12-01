@@ -1,139 +1,222 @@
-<!DOCTYPE html>
-<html>
-
+<!doctype html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width">
-  <script>
-    window.MathJax = {
-      tex: {inlineMath: [['$', '$'], ['\\(', '\\)']]}
-    };
-  </script>
-  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Oleksandr Volkov's research, publications, preprints, and conference talks in probability and mathematical statistics.">
   <title>Oleksandr Volkov</title>
-  <link href="css/style.css" rel="stylesheet" type="text/css" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css"
-    integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
-  <link href=https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css rel="stylesheet">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap"
-    rel="stylesheet">
-
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
-<body class="ibm-plex-sans-regular">
-  <script src="js/script.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.0/js/bootstrap.bundle.min.js"></script>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Main navigation">
+      <ul class="nav-links" role="list">
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#preprints">Preprints</a></li>
+        <li><a href="#talks">Talks</a></li>
+        <li><a href="#teaching">Teaching</a></li>
+        <li><a href="assets/cv.pdf" target="_blank" rel="noopener">CV</a></li>
+      </ul>
+    </nav>
+  </header>
 
-  <nav class="navbar navbar-light navbar-expand-lg fixed-top" style='background-color: rgb(255, 249, 249)'>
-    <a class="navbar-brand" id='branding' href="/">About me</a>
-    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
-      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarNav">
-      <ul class="navbar-nav">
-        <li class="nav-item">
-          <a class="nav-link" href="html/research.html">Publications</a>
+  <aside class="profile" aria-labelledby="profile-name">
+    <img class="profile-photo" src="assets/profile.jpg" alt="Portrait of Oleksandr Volkov" width="400" height="390">
+    <h1 id="profile-name">Oleksandr Volkov</h1>
+    <ul class="contact-links" role="list" aria-label="Contact and profiles">
+      <li><a href="mailto:oleksandr_volkov@berkeley.edu"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Email</a></li>
+      <li><a href="https://orcid.org/0009-0004-0247-9921" rel="me"><i class="fa-brands fa-orcid" aria-hidden="true"></i>ORCID</a></li>
+    </ul>
+  </aside>
+
+  <main class="page-content" id="main-content" tabindex="-1">
+    <section class="intro" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About me</h2>
+      <p>
+        I work in analysis and probability, focusing on the construction and approximation properties of linear operators.
+        I also study analytic characterizations of probability distributions, entropy contraction for Markov operators,
+        and regularity and rigidity problems in complex analysis.
+      </p>
+    </section>
+
+    <section class="academic-section" id="publications" aria-labelledby="publications-title">
+      <h2 id="publications-title">Publications</h2>
+      <ul class="entry-list" role="list">
+        <li class="entry">
+          <h3 class="entry-title" id="apery-sets">Apéry sets and the matricial dimension of numerical semigroups</h3>
+          <p class="entry-authors">O.&nbsp;Volkov</p>
+          <p class="entry-detail">
+            <cite>Bulletin of the Australian Mathematical Society</cite> (to&nbsp;appear)
+            <a class="entry-link" href="assets/papers/apery-sets-and-matricial-dimension.pdf#page=1" aria-describedby="apery-sets">PDF</a>
+          </p>
         </li>
-        <li class="nav-item">
-          <a class="nav-link" href="html/talks.html">Talks</a>
+        <li class="entry">
+          <h3 class="entry-title" id="variance-functions">On power series distributions with prescribed variance functions</h3>
+          <p class="entry-authors">O.&nbsp;Volkov</p>
+          <p class="entry-detail">
+            <cite>Statistics &amp; Probability Letters</cite> 241 (2027), 110972
+            <a class="entry-link" href="https://doi.org/10.1016/j.spl.2026.110972" aria-describedby="variance-functions">DOI</a>
+          </p>
         </li>
-        <li class="nav-item">
-          <a class="nav-link" href="html/work.html">Work Experience</a>
+        <li class="entry">
+          <h3 class="entry-title" id="fermat-equation">Complete classification of meromorphic solutions of a Fermat-type difference equation</h3>
+          <p class="entry-authors">O.&nbsp;Volkov</p>
+          <p class="entry-detail">
+            <cite>Bulletin of the Australian Mathematical Society</cite> · First View (2026), 1–9
+            <a class="entry-link" href="https://doi.org/10.1017/S0004972726102202" aria-describedby="fermat-equation">DOI</a>
+          </p>
         </li>
-        <li class="nav-item">
-          <a class="nav-link" href="html/teaching.html">Teaching</a>
+        <li class="entry">
+          <h3 class="entry-title" id="mixed-structures">Mixed exponential statistical structures and their approximation operators</h3>
+          <p class="entry-authors"><strong>O.&nbsp;Volkov</strong>, Yu.&nbsp;Volkov, and N.&nbsp;Voinalovych</p>
+          <p class="entry-detail">
+            <cite>Matematychni Studii</cite> 65(2) (2026), 182–190
+            <a class="entry-link" href="https://doi.org/10.30970/ms.65.2.182-190" aria-describedby="mixed-structures">DOI</a>
+          </p>
         </li>
-        <li class="nav-item">
-          <a class="nav-link" href="assets/cv.pdf" target="_blank">CV</a>
+        <li class="entry">
+          <h3 class="entry-title" id="type-b-structures">On the class of exponential statistical structures of type B</h3>
+          <p class="entry-authors"><strong>O.&nbsp;Volkov</strong>, Yu.&nbsp;Volkov, and N.&nbsp;Voinalovych</p>
+          <p class="entry-detail">
+            <cite>Bulletin of Taras Shevchenko National University of Kyiv. Physics and Mathematics</cite> 82(1) (2026), 34–42
+            <a class="entry-link" href="https://doi.org/10.17721/1812-5409.2026/1.5" aria-describedby="type-b-structures">DOI</a>
+          </p>
         </li>
       </ul>
-    </div>
-  </nav>
+    </section>
 
-  <div class="sidenav">
-    <br>
-    <div class="image">
-      <img src="assets/profile.jpg" alt="" class="profile-pic">
-    </div>
-    <div class='text-center'>
-      <h3>Oleksandr Volkov</h3>
-      <p style='font-size: 16px'>Statistics MA Student<br>at UC Berkeley</p>
-    </div>
-    <div style='padding-left: 10%'>
-      <i class="fa fa-location-dot"></i><span>Albany, CA</span>
-      <br>
-      <a href='mailto:oleksandr_volkov[at]berkeley[dot]edu' id='side-link'>
-        <i class="fa fa-envelope"></i><span>Email</span>
-      </a>
-      <br>
-      <a href='https://scholar.google.com/citations?user=jDzYDVEAAAAJ&hl=en' id='side-link' target="_blank" rel="noopener noreferrer">
-        <i class="fa fa-graduation-cap"></i><span>Google Scholar</span>
-      </a>
-      <br>
-      <a href='https://www.linkedin.com/in/oleksandr-volkov-44198728a/' id='side-link' target="_blank" rel="noopener noreferrer">
-        <i class="fa-brands fa-linkedin"></i><span>LinkedIn</span>
-      </a>
-      <br>
-      
-    </div>
-  </div>
+    <section class="academic-section" id="preprints" aria-labelledby="preprints-title">
+      <h2 id="preprints-title">Preprints</h2>
+      <ul class="entry-list" role="list">
+        <li class="entry">
+          <h3 class="entry-title" id="first-eigenvalue">Isolation of the first eigenvalue of the local and fractional vectorial <i>p</i>-Laplacians</h3>
+          <p class="entry-authors"><strong>O.&nbsp;Volkov</strong> and N.&nbsp;Voinalovych</p>
+          <p class="entry-detail">
+            <a class="entry-link" href="assets/papers/first-eigenvalue-of-vectorial-p-laplacians.pdf" aria-describedby="first-eigenvalue">PDF</a>
+          </p>
+        </li>
+        <li class="entry">
+          <h3 class="entry-title" id="potts-channel">A sharp entropy inequality for the Potts channel: KL contraction for lazy random walks on complete bipartite graphs</h3>
+          <p class="entry-authors">O.&nbsp;Volkov</p>
+          <p class="entry-detail">
+            <a class="entry-link" href="assets/papers/potts-channel-entropy-inequality.pdf" aria-describedby="potts-channel">PDF</a>
+          </p>
+        </li>
+        <li class="entry">
+          <h3 class="entry-title" id="sample-mean-operators">Sharp simultaneous asymptotic expansions for sample-mean operators from natural exponential families</h3>
+          <p class="entry-authors">O.&nbsp;Volkov</p>
+          <p class="entry-detail">
+            <a class="entry-link" href="https://arxiv.org/pdf/2611.28165" aria-describedby="sample-mean-operators">PDF</a>
+          </p>
+        </li>
+        <li class="entry">
+          <h3 class="entry-title" id="density-regularity">Density regularity from derivative growth of Cauchy-type integrals</h3>
+          <p class="entry-authors">O.&nbsp;Volkov</p>
+          <p class="entry-detail">
+            <a class="entry-link" href="https://arxiv.org/pdf/2611.28166" aria-describedby="density-regularity">PDF</a>
+          </p>
+        </li>
+        <li class="entry">
+          <h3 class="entry-title" id="multiscale-log-sobolev">A multiscale criterion for <i>p</i>-log-Sobolev inequalities on ℕ</h3>
+          <p class="entry-authors">O.&nbsp;Volkov</p>
+          <p class="entry-detail">
+            <a class="entry-link" href="assets/papers/multiscale-criterion-for-p-log-sobolev-inequalities.pdf" aria-describedby="multiscale-log-sobolev">PDF</a>
+          </p>
+        </li>
+        <li class="entry">
+          <h3 class="entry-title">On the local structure and approximation stability of block isotropic Gaussian fields</h3>
+          <p class="entry-authors">M.&nbsp;Jeong, A.&nbsp;Strang, and <strong>O.&nbsp;Volkov</strong></p>
+          <p class="entry-detail">Preprint forthcoming</p>
+        </li>
+      </ul>
+    </section>
 
-  <div class="main" id='main-content'>
-    <br>
-    <div style='padding-right:20%; font-size: 18px'>
-      <p><b>Welcome to my homepage!</b></p>
-      <p>I am a M.A student in the Department of Statistics at the University of California, Berkeley, where
-        I am very fortunate to be advised by Professors 
-        <a href="https://www.stat.berkeley.edu/~aditya/" id='link' target="_blank" rel="noopener noreferrer" style='font-size:18px'>Aditya Guntuboyina</a> and 
-        <a href="https://www.alexanderstrang.com/" id='link' target="_blank" rel="noopener noreferrer" style='font-size:18px'>Alexander Strang</a>.
-      </p><p>
-        My research focuses on continuous approaches to tree-structured machine learning models with the aim of
-        improving predictive accuracy and interpretability. In parallel I study randomized dynamical systems and 
-        their connections to stochastic learning dynamics 
-        in order to understand convergence behavior and generalization in high-dimensional models
-        
-      </p>
-      <p>Previously, I was an undergraduate at Taras Shevchenko National University of Kyiv (top 1 university in Ukraine),
-        where I received a B.S in Software Engineering with a specialization in Mathematical Informatics. I graduated first in my class (1st out of 115 students). 
-        While there, I had the great fortune of being advised by Professor 
-        <a href="https://csc.knu.ua/en/person/kashpur" id='link' target="_blank" rel="noopener noreferrer" style='font-size:18px'>Olena F. Kashpur</a>.
-      </p>
-      <p>I was also a Student Research Fellow in the Department of Mathematics at the Central Ukrainian State University, where
-        I was very lucky to be advised by Professors 
-        <a href="https://www.mathnet.ru/php/person.phtml?personid=25098&option_lang=eng" id='link' target="_blank" rel="noopener noreferrer" style='font-size:18px'>Yurii Volkov</a> and 
-        <a href="https://cusu.edu.ua/ua/k09/sklad-kafedri/15735-voinalovych-nataliia-mykhailivna" id='link' target="_blank" rel="noopener noreferrer" style='font-size:18px'>Nataliia Voinalovych</a>. 
-        There, I studied the application of linear operator theory in the structural analysis of statistical models,
-        developing operator-based characterizations for estimators in both classical parametric statistics 
-        and modern Statistical Learning.
-      </p>
-     
-      <!-- <p>Here is a copy of my <a class="default-link" href="assets/cv.pdf" target="_blank" rel="noopener noreferrer"id="link" style='font-size:18px'>CV</a>. You can reach me at oleksandr_volkov[at]berkeley[dot]edu.</p> -->
-      <br>
-      
+    <section class="academic-section" id="talks" aria-labelledby="talks-title">
+      <h2 id="talks-title">Talks &amp; Conferences</h2>
+      <ul class="entry-list" role="list">
+        <li class="entry">
+          <h3 class="entry-title" id="operator-semigroups">On the relationship between resolvents and fractional powers of generators of operator semigroups</h3>
+          <p class="entry-authors">O.&nbsp;Volkov</p>
+          <p class="entry-detail">
+            <cite>International Conference of Young Mathematicians</cite><br>
+            Institute of Mathematics, National Academy of Sciences of Ukraine · Kyiv, Ukraine · June 3–5, 2026
+            <a class="entry-link" href="https://www.imath.kiev.ua/~young/youngconf2026/abstracts/Volkov.pdf" aria-describedby="operator-semigroups">PDF</a>
+          </p>
+        </li>
+        <li class="entry">
+          <h3 class="entry-title" id="multivariate-power-series">Methods of constructing multivariate power series distributions</h3>
+          <p class="entry-authors"><strong>O.&nbsp;Volkov</strong> and Yu.&nbsp;Volkov</p>
+          <p class="entry-detail">
+            <cite>XX International Scientific Mykhailo Kravchuk Conference</cite><br>
+            Igor Sikorsky Kyiv Polytechnic Institute · Kyiv, Ukraine · November 17–20, 2025
+            <a class="entry-link" href="https://matan.kpi.ua/media/2025/kravchuk-conf-2025/kravchuk-conf-2025-abstracts.pdf#page=147" aria-describedby="multivariate-power-series">PDF</a>
+          </p>
+        </li>
+        <li class="entry">
+          <h3 class="entry-title" id="mean-parameterization">One power series distribution with parameterization by mean</h3>
+          <p class="entry-authors">O.&nbsp;Volkov</p>
+          <p class="entry-detail">
+            <cite>International Conference of Young Mathematicians</cite><br>
+            Institute of Mathematics, National Academy of Sciences of Ukraine · Kyiv, Ukraine · June 1–3, 2023
+            <a class="entry-link" href="https://alexvolkov0404.github.io/assets/proceedings/One_power_series_distribution_with_parameterization_by_mean.pdf" aria-describedby="mean-parameterization">PDF</a>
+          </p>
+        </li>
+      </ul>
+    </section>
 
-      <h5><b>Research interests</b></h5>
-      <p>My research lies at the intersection of statistical modeling, high-dimensional learning theory, and stochastic dynamical systems. Some specifics are below: </p>
-      <li><b>Operator Theory in Statistical Learning:</b> linear operators on function spaces; methods for analyzing stability and convergence;
-         operator representations of statistical models and learning systems. </li>
-      <li><b>Randomized dynamical systems:</b> long-time behavior of stochastic systems; convergence to equilibria in high dimensions; 
-        limits of local analysis in nonlinear systems; stability of learning dynamics. </li>
-      <li><b>Statistical Machine Learning Theory:</b> continuous analogues of tree-based models;  
-        behavior and scaling in high-dimensional settings; Gaussian Process perspectives on learning procedures.</li>
-      <li><b>Quantitative modeling and prediction:</b> statistical learning for financial forecasting and risk assessment;
-        modeling credit borrower behavior and default probabilities.</li>
-    </div>
-  </div>
-  <br>
+    <section class="academic-section" id="teaching" aria-labelledby="teaching-title">
+      <h2 id="teaching-title">Teaching</h2>
+      <ul class="entry-list" role="list">
+        <li class="entry teaching-group">
+          <div>
+            <h3 class="entry-title">University of California, Berkeley</h3>
+            <p class="entry-authors">Graduate Student Instructor</p>
+          </div>
+          <ul class="entry-list course-list" role="list">
+            <li>
+              <span class="course-name">Advanced Special Topics in Controls
+                <small class="course-code">MECENG 292B</small>
+              </span>
+              <span class="course-term">Spring 2026</span>
+            </li>
+          </ul>
+        </li>
+        <li class="entry teaching-group">
+          <div>
+            <h3 class="entry-title">Taras Shevchenko National University of Kyiv</h3>
+            <p class="entry-authors">Teaching Assistant</p>
+          </div>
+          <ul class="entry-list course-list" role="list">
+            <li>
+              <span class="course-name">Functional Analysis</span>
+              <span class="course-term">Fall 2024</span>
+            </li>
+            <li>
+              <span class="course-name">Probability Theory and Mathematical Statistics</span>
+              <span class="course-term">Spring 2024</span>
+            </li>
+            <li>
+              <span class="course-name">Complex Analysis</span>
+              <span class="course-term">Fall 2023</span>
+            </li>
+            <li>
+              <span class="course-name">Mathematical Analysis</span>
+              <span class="course-term">Spring 2023</span>
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </section>
 
-  <!-- ❤️ -->
-  <footer>
-   
-  </footer>
-    
+    <footer class="site-footer">
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </footer>
+  </main>
 </body>
 </html>
